@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beckman Floor Covering | Flooring Installation in Omaha, NE</title>
+<meta name="description" content="Beckman Floor Covering LLC installs tile, luxury vinyl plank, hardwood, laminate and carpet in Omaha, Ralston, La Vista, Bellevue, Papillion, Blair, Gretna, Valley and surrounding areas. Call 402.518.1042.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Beckman Floor Covering | Omaha, NE">
+<meta property="og:description" content="Flooring installation in Omaha and surrounding areas. Call 402.518.1042.">
+<meta property="og:image" content="og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Beckman Floor Covering LLC","telephone":"+1-402-518-1042","address":{"@type":"PostalAddress","addressLocality":"Omaha","addressRegion":"NE","addressCountry":"US"},"areaServed":["Omaha","Ralston","La Vista","Bellevue","Papillion","Blair","Gretna","Valley"]}
+</script>
+<style>
+  /* VOICE: friendly local tradesman, clean and trustworthy
+     IDEA: a freshly installed floor — straight plank lines, warm oak, crisp white walls
+     PICTURE: the mascot kicking out a carpet roll, standing on an oak plank floor
+     COLOUR/TYPE: white + charcoal, deep blue (his cap) as primary, oak as accent; Archivo + Inter
+     LAYOUT: sticky header, hero, services, areas, process, contact, footer */
+  :root{
+    --ink:#1f2933; --muted:#5b6673; --blue:#1f4e79; --blue-d:#163b5e; --oak:#c99a62; --oak-l:#f3e7d8;
+    --stone:#f4f6f8; --line:#e3e7ec; --white:#fff; --r:10px; --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font:16px/1.6 "Inter",system-ui,sans-serif;color:var(--ink);background:var(--white);overflow-x:clip}
+  img{max-width:100%;display:block}
+  h1,h2,h3{font-family:"Archivo",system-ui,sans-serif;line-height:1.08;text-wrap:balance}
+  a{color:inherit}
+  .wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px "Inter",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:var(--blue-d)}
+  .btn-line{border-color:var(--line);background:#fff;color:var(--ink)}.btn-line:hover{border-color:var(--blue);color:var(--blue)}
+  .btn:focus-visible,a:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
+  .tag{display:inline-block;font-weight:600;font-size:14px;color:var(--blue);background:#e8f0f8;padding:6px 14px;border-radius:999px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand-mark{width:62px;height:50px;display:grid;place-items:center}.brand-mark img{width:100%;height:100%;object-fit:contain}
+  .brand-mark img{width:100%;height:100%}
+  .brand b{display:block;font:800 20px/1 "Archivo",sans-serif;letter-spacing:.04em}
+  .brand small{display:block;font-size:12px;color:var(--muted);letter-spacing:.06em;margin-top:3px}
+  .links{display:flex;align-items:center;gap:28px;list-style:none}
+  .links a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted)}
+  .links a:hover{color:var(--blue)}
+  .links .btn{color:#fff;min-height:44px;padding:0 20px;font-size:15px}
+  .menu{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+  .menu span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;border-radius:2px}
+
+  /* hero */
+  .hero{background:linear-gradient(180deg,var(--stone),#fff)}
+  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 56px}
+  .hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:800;margin:18px 0 18px;letter-spacing:-.01em}
+  .hero p.lead{font-size:18px;color:var(--muted);max-width:520px;margin-bottom:30px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .phone-big{display:block;margin-top:26px;font-size:15px;color:var(--muted)}
+  .phone-big a{font:800 26px "Archivo",sans-serif;color:var(--ink);text-decoration:none;display:block;margin-top:2px;white-space:nowrap}
+  .scene{position:relative;aspect-ratio:1175/955;background:#fff;border-radius:18px;box-shadow:0 20px 50px rgba(31,41,51,.12);max-width:540px;margin-left:auto;width:100%}
+  .scene .sun{position:absolute;inset:6% 6% 22% 6%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffffff,#e4ecf4 70%)}
+  .scene .floor{position:absolute;left:0;right:0;bottom:4%;height:24%;border-radius:14px;overflow:hidden;
+    background:repeating-linear-gradient(90deg,transparent 0 118px,rgba(120,82,40,.25) 118px 120px),
+               repeating-linear-gradient(180deg,#dcb88c 0 30px,#d2ab7b 30px 31px,#e2c29a 31px 61px,#cfa676 61px 62px);
+    box-shadow:inset 0 10px 18px rgba(0,0,0,.08)}
+  .scene img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain}
+
+  /* trust strip */
+  .strip{border-block:1px solid var(--line)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:26px 0}
+  .strip div{display:flex;gap:12px;align-items:center;font-weight:600;font-size:15px}
+  .strip svg{width:26px;height:26px;color:var(--oak);flex:none}
+
+  section{padding:88px 0}
+  .head{max-width:640px;margin-bottom:44px}
+  .head h2{font-size:clamp(30px,3.6vw,42px);font-weight:800;margin:14px 0 12px}
+  .head p{color:var(--muted);font-size:17px}
+
+  /* services */
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .svc{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:#fff;transition:box-shadow .2s,transform .2s}
+  .svc:hover{box-shadow:0 16px 36px rgba(31,41,51,.08);transform:translateY(-2px)}
+  .svc .ic{width:50px;height:50px;border-radius:12px;background:var(--oak-l);color:#8a5f31;display:grid;place-items:center;margin-bottom:18px}
+  .svc .ic svg{width:26px;height:26px}
+  .svc h3{font-size:20px;margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:15.5px}
+
+  /* areas */
+  .areas{background:var(--blue);color:#fff}
+  .areas .head p{color:#c9d8e8}
+  .areas .tag{background:rgba(255,255,255,.12);color:#fff}
+  .areas-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;list-style:none}
+  .chips li{background:#fff;color:var(--ink);font-weight:600;padding:12px 20px;border-radius:999px;display:flex;align-items:center;gap:8px}
+  .chips li svg{width:16px;height:16px;color:var(--oak)}
+  .chips li.more{background:transparent;color:#fff;border:1.5px dashed rgba(255,255,255,.5)}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;list-style:none}
+  .steps li{background:var(--stone);border-radius:var(--r);padding:26px}
+  .steps .n{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font:700 16px "Archivo",sans-serif;display:grid;place-items:center;margin-bottom:16px}
+  .steps h3{font-size:18px;margin-bottom:6px}
+  .steps p{color:var(--muted);font-size:15px}
+
+  /* contact */
+  .contact{background:var(--stone)}
+  .contact-in{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .cards{display:grid;gap:14px}
+  .ci{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;text-decoration:none}
+  a.ci:hover{border-color:var(--blue)}
+  .ci .ic{width:48px;height:48px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;flex:none}
+  .ci .ic svg{width:22px;height:22px}
+  .ci small{display:block;color:var(--muted);font-size:13px}
+  .ci b{font-size:18px}
+  form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  form h3{grid-column:1/-1;font-size:22px}
+  .full{grid-column:1/-1}
+  label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  input,select,textarea{width:100%;font:16px "Inter",sans-serif;padding:12px 14px;border:1px solid #cfd6de;border-radius:8px;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+  textarea{min-height:110px;resize:vertical}
+  form .btn{width:100%}
+  .note{font-size:13px;color:var(--muted)}
+
+  footer{background:var(--ink);color:#aab4bf;padding:36px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+  footer b{color:#fff}
+  footer a{text-decoration:none}footer a:hover{color:#fff}
+
+  .callbar{display:none}
+
+  @media(max-width:960px){
+    .hero-in,.areas-in,.contact-in{grid-template-columns:1fr}
+    .scene{max-width:420px;margin:0 auto;order:-1}
+    .hero-in{padding:32px 0 48px;gap:20px}
+    .grid,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:720px){
+    .menu{display:block}
+    .links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--line)}
+    .links.open{display:flex}
+    .links a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+    .links .btn{margin-top:14px}
+    .grid,.steps,form{grid-template-columns:1fr}
+    section{padding:64px 0}
+    form{padding:22px}
+    .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:10px;gap:10px}
+    .callbar .btn{min-height:48px}
+    body{padding-bottom:70px}
+  }
+  @media(max-width:420px){.strip .wrap{grid-template-columns:1fr}.brand small{display:none}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.svc{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Beckman Floor Covering, back to top">
+      <span class="brand-mark"><img src="logo.jpg" alt=""></span>
+      <span><b>BECKMAN</b><small>FLOOR COVERING LLC</small></span>
+    </a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#areas">Service Areas</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn btn-blue" href="tel:4025181042">Call 402.518.1042</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap hero-in">
+      <div>
+        <span class="tag">Omaha, NE flooring installation</span>
+        <h1>New floors, installed right.</h1>
+        <p class="lead">Beckman Floor Covering installs tile, luxury vinyl plank, hardwood, laminate and carpet for homes and businesses across the Omaha metro.</p>
+        <div class="cta">
+          <a class="btn btn-blue" href="#contact">Get a free estimate</a>
+          <a class="btn btn-line" href="sms:4025181042">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text us</a>
+        </div>
+        <span class="phone-big">Call or text anytime<a href="tel:4025181042">402.518.1042</a></span>
+      </div>
+      <div class="scene"><img src="logo.jpg" alt="Beckman Floor Covering LLC logo"></div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2C20 17.5 12 22 12 22z"/><circle cx="12" cy="10" r="3"/></svg>Local to Omaha</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Free estimates</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>All major floor types</div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M10 21v-6h4v6"/></svg>Homes &amp; businesses</div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">Services</span>
+        <h2>Everything from tear-out to the final threshold</h2>
+        <p>One bathroom or the whole house, we handle the prep and the install so your floor looks clean and lasts.</p>
+      </div>
+      <div class="grid">
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></div><h3>Tile</h3><p>Ceramic and porcelain floors, showers and backsplashes, set flat with even grout lines.</p></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h11M17 6h4M3 12h5M11 12h10M3 18h13M19 18h2"/></svg></div><h3>Luxury vinyl plank</h3><p>Waterproof, tough LVP and LVT for kitchens, basements, and homes with kids or pets.</p></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18M3 15h18M10 3v6M15 9v6M8 15v6"/></svg></div><h3>Hardwood</h3><p>Solid and engineered hardwood that adds warmth and value to any room.</p></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8h20M2 16h20M8 8v8M16 8v8"/></svg></div><h3>Laminate</h3><p>The look of real wood on a smaller budget, installed quickly with little disruption.</p></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 20c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></div><h3>Carpet</h3><p>Bedrooms, stairs and living rooms, stretched tight with clean, hidden seams.</p></div>
+        <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Removal &amp; prep</h3><p>Old floor tear-out, subfloor repair and leveling, the step that makes an install last.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap areas-in">
+      <div class="head" style="margin:0">
+        <span class="tag">Service areas</span>
+        <h2>Based in Omaha, serving the whole metro</h2>
+        <p>Not sure if we come to you? If you're near any of these towns, give us a call.</p>
+      </div>
+      <ul class="chips">
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Omaha</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Ralston</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>La Vista</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Bellevue</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Papillion</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Blair</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Gretna</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a8 8 0 0 0-8 8.2C4 17.5 12 22 12 22s8-4.5 8-11.8A8 8 0 0 0 12 2zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Valley</li>
+        <li class="more">+ surrounding areas</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="head">
+        <span class="tag">How it works</span>
+        <h2>Simple from first call to final walkthrough</h2>
+      </div>
+      <ol class="steps">
+        <li><div class="n">1</div><h3>Call or text</h3><p>Tell us about the rooms and the kind of floor you have in mind.</p></li>
+        <li><div class="n">2</div><h3>Measure &amp; quote</h3><p>We come out, measure, go over options and give you a clear price.</p></li>
+        <li><div class="n">3</div><h3>Install</h3><p>We prep the subfloor and install your new floor on schedule.</p></li>
+        <li><div class="n">4</div><h3>Walkthrough</h3><p>We look it over with you and clean up before we leave.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-in">
+      <div>
+        <div class="head" style="margin-bottom:28px">
+          <span class="tag">Contact</span>
+          <h2>Get your free estimate</h2>
+          <p>Call or text and we'll set up a time to measure. Serving Omaha and surrounding areas.</p>
+        </div>
+        <div class="cards">
+          <a class="ci" href="tel:4025181042"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Call</small><b>402.518.1042</b></span></a>
+          <a class="ci" href="sms:4025181042"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><small>Text</small><b>402.518.1042</b></span></a>
+          <div class="ci"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2C20 17.5 12 22 12 22z"/><circle cx="12" cy="10" r="3"/></svg></span><span><small>Based in</small><b>Omaha, NE</b></span></div>
+        </div>
+      </div>
+
+      <form id="quote">
+        <h3>Send a quick request</h3>
+        <div><label for="n">Name</label><input id="n" required autocomplete="name"></div>
+        <div><label for="t">Town</label><input id="t" autocomplete="address-level2" placeholder="e.g. Papillion"></div>
+        <div class="full"><label for="f">Flooring type</label>
+          <select id="f"><option>Not sure yet</option><option>Tile</option><option>Luxury vinyl plank</option><option>Hardwood</option><option>Laminate</option><option>Carpet</option><option>Removal / prep only</option></select></div>
+        <div class="full"><label for="d">Project details</label><textarea id="d" placeholder="Which rooms, rough square footage, timeline"></textarea></div>
+        <div class="full"><button class="btn btn-blue" type="submit">Text my request</button></div>
+        <p class="note full">This opens a text message to 402.518.1042 with your details filled in. On a computer? Just call or text the number above.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Beckman Floor Covering LLC</b> · Omaha, NE · © <span id="y">2026</span></div>
+    <div><a href="tel:4025181042">402.518.1042</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-blue" href="tel:4025181042">Call</a>
+  <a class="btn btn-line" href="sms:4025181042">Text</a>
+</div>
+
+<script>
+{
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const menu = document.querySelector('.menu'), links = document.querySelector('.links');
+  menu.addEventListener('click', () => menu.setAttribute('aria-expanded', links.classList.toggle('open')));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  document.getElementById('quote').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const msg = `Hi, I'd like a flooring estimate.\nName: ${v('n')}\nTown: ${v('t')}\nFloor: ${v('f')}\n${v('d')}`;
+    const sep = /iPhone|iPad|Mac/.test(navigator.userAgent) ? '&' : '?';
+    location.href = 'sms:4025181042' + sep + 'body=' + encodeURIComponent(msg);
+  });
+}
+</script>
+</body>
+</html>
