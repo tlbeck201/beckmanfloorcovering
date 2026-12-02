@@ -76,9 +76,10 @@
   .head p{color:var(--gray);font-size:17px}
 
   /* services */
-  .svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-  .svc{padding:36px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;transition:background .2s}
+  .svc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .svc{grid-column:span 2;padding:36px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;transition:background .2s}
   .svc::before{content:"";position:absolute;left:0;top:0;width:0;height:4px;background:var(--red);transition:width .25s}
+  .svc:nth-child(4),.svc:nth-child(5){grid-column:span 3}
   .svc:hover{background:var(--soft)}.svc:hover::before{width:100%}
   .svc svg{width:34px;height:34px;color:var(--red);margin-bottom:20px}
   .svc h3{font-size:22px;font-weight:800;margin-bottom:8px}
@@ -128,6 +129,8 @@
     .hero{padding:48px 0}
     .hero-in{grid-template-columns:1fr;gap:32px}
     .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:auto}
+    .svc:nth-child(5){grid-column:1/-1}
     .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
     .areas-in,.contact-in{grid-template-columns:1fr}
   }
@@ -220,7 +223,6 @@
       <div class="svc-grid">
         <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 14c2-2 4-2 6 0s4 2 6 0 4-2 6 0M3 20c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg><h3>Carpet</h3><p>Bedrooms, stairs and living rooms, stretched tight with clean, hidden seams.</p></div>
         <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M3 15h18M10 3v6M15 9v6M8 15v6"/></svg><h3>Hardwood</h3><p>Solid and engineered hardwood that adds warmth and value to any room.</p></div>
-        <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg><h3>Tile</h3><p>Ceramic and porcelain floors, showers and backsplashes, set flat with even grout lines.</p></div>
         <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h11M17 6h4M3 12h5M11 12h10M3 18h13M19 18h2"/></svg><h3>Luxury Vinyl Plank</h3><p>Waterproof, tough LVP and LVT for kitchens, basements, and homes with kids or pets.</p></div>
         <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 8h20M2 16h20M8 8v8M16 8v8"/></svg><h3>Laminate</h3><p>The look of real wood on a smaller budget, installed quickly with little disruption.</p></div>
         <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><h3>Removal &amp; Prep</h3><p>Old floor tear-out, subfloor repair and leveling, the step that makes an install last.</p></div>
